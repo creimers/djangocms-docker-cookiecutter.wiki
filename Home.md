@@ -12,7 +12,8 @@
 
 * `Models aren't loaded yet.`
 
-most likely the problem is that djangocms < 3.1 does not support django 1.8.
+    - most likely the problem is that djangocms < 3.1 does not support django 1.8.
+    - however, it can also be a filer resp. [mptt problem](https://github.com/divio/django-filer/issues/513)
 
 * `django.db.migrations.state.InvalidBasesError: Cannot resolve bases for ...`
 
