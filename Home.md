@@ -11,9 +11,10 @@
 # errors
 
 * `Models aren't loaded yet.`
-
+    - most likely a dependency problem regarding ploymorphic
     - most likely the problem is that djangocms < 3.1 does not support django 1.8.
     - however, it can also be a filer resp. [mptt problem](https://github.com/divio/django-filer/issues/513)
+    - in general, take good care of looking into dependencies and `MIGRATION_MODULES` if updating from `1.6`
 
 * `django.db.migrations.state.InvalidBasesError: Cannot resolve bases for ...`
 
