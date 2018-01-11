@@ -25,3 +25,12 @@ try to comment out all filer related apps. Migrate. Comment them in again...
 clear database first: `docker-compose run django python ./src/manage.py sqlflush`
 
 enter psql: `docker-compose run postgres bash`, `psql -h postgres -U postgres`
+
+# update django from 1.6 (and south) to >=1.7
+1. remove cascade once and for all
+2. migrations löschen
+3. django 1.7.11 und cms 3.0.18 installieren
+4. mit makemigrations neue migrations machen
+5. migrate cms —fake
+6. migrate easy_thumbnails —fake
+7. migrate
