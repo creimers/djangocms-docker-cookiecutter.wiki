@@ -4,6 +4,10 @@
 
 `manage.py dumpdata --natural-foreign > db_dump.json`
 
+or 
+
+`venv/bin/python manage.py dumpdata --exclude auth.permission --exclude contenttypes --natural-foreign > db.json`
+
 * load data
 
 `manage.py loaddata "db_dump.json"`
