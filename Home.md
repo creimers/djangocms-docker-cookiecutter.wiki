@@ -26,6 +26,9 @@ clear database first: `docker-compose run django python ./src/manage.py sqlflush
 
 enter psql: `docker-compose run postgres bash`, `psql -h postgres -U postgres`
 
+* `module 'html.parser' has no attribute 'HTMLParseError'`
+Most likely an incompatibility between django<1.8 and python>=3.5
+
 # update django from 1.6 (and south) to >=1.7
 1. remove cascade once and for all
 2. migrations löschen
