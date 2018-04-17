@@ -27,10 +27,13 @@ clear database first: `docker-compose run django python ./src/manage.py sqlflush
 enter psql: `docker-compose run postgres bash`, `psql -h postgres -U postgres`
 
 * `module 'html.parser' has no attribute 'HTMLParseError'`
+
 Most likely an incompatibility between django<1.8 and python>=3.5
 
 * `django.db.migrations.state.InvalidBasesError: Cannot resolve bases for [...]`
-???
+
+Check this out: https://stackoverflow.com/questions/30267237/invalidbaseserror-cannot-resolve-bases-for-modelstate-users-groupproxy#31733326
+
 
 # update django from 1.6 (and south) to >=1.7
 1. remove cascade once and for all
